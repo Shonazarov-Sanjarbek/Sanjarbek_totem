@@ -1,0 +1,27 @@
+.price{
+    width: 100%;
+    @include dfc();
+    gap: 40px;
+    &__block{
+        width: 100%;
+        @include dfc(start, center);
+        gap: 10px;
+    }
+    &__subtitle{
+        font-size: 36px;
+        font-weight: 600;
+        line-height: 42px;
+        color: $primary-tx;
+    }
+    &__title{
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 42px;
+        color: $comment-txt;
+    }
+    &__wrapper{
+        width: 100%;
+        @include gridcol(start);
+        gap: 20px;
+    }
+}

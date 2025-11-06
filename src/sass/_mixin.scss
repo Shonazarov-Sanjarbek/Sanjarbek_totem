@@ -1,0 +1,17 @@
+/* _mixins.scss */
+@mixin df($justify: center, $align: center) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+@mixin dfc($align: center, $justify: center) {
+  display: flex;
+  flex-direction: column;
+  align-items: $align;
+  justify-content: $justify;
+}
+@mixin gridcol($justify: center) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: $justify;
+}

@@ -1,0 +1,42 @@
+.hero {
+    width: 100%;
+    background: linear-gradient(135deg, #211C24 60%, #FF6D00);
+
+    &__block {
+        width: 100%;
+        @include df(space-between, center);
+        height: 546px;
+        margin-bottom: 140px;
+    }
+
+    &__desc {
+        width: 70%;
+        @include dfc(start, center);
+        gap: 24px;
+        span {
+            color: $comment-tx;
+        }
+    }
+
+    &__img {
+        width: 40%;
+        height: 100%;
+        @include df(center, end);
+        img {
+            height: 489px;
+        }
+    }
+    &__subtitle {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 50px;
+        color: #fff;
+    }
+    &__btn{
+        background: inherit;
+        border: 1px solid #8c8c8c;
+        border-radius: 6px;
+        color: #fff;
+        padding: 16px 56px;
+    }
+}

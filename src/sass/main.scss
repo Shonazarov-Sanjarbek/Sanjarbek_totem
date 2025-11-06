@@ -1,0 +1,11 @@
+/* main.scss */
+@import "./variable";
+@import "./mixin";
+@import "./reset";
+
+
+@import "../components/navbar/navbar";
+@import "../components/nav/nav";
+@import "../components/hero/hero";
+@import "../components/price/price";
+@import "../components/PriceCard/pricecard";

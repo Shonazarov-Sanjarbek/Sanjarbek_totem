@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Actor&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Afacad&display=swap');
+.price {
+    &__card {
+        width: 361px;
+        height: 291px;
+        background: linear-gradient(45deg, #E76C48, #E49359);
+        border-radius: 8px;
+        @include dfc();
+        color: #fff;
+    }
+    &__top{
+        width: 90%;
+        @include df(space-between, start);
+        p{
+            font-size: 40px;
+            font-weight: 400;
+            font-family: "Actor", sans-serif;
+        }
+    }
+    &__txt{
+        width: 90%;
+        font-size: 20px;
+        font-weight: 600;
+        font-family: "Afacad", sans-serif;
+        line-height: 24px;
+    }
+    &__comment{
+        width: 90%;
+        font-size: 15px;
+        line-height: 18px;
+        font-weight: 400;
+        font-family: "Afacad", sans-serif;
+    }
+}
